@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线投稿 - 大学生生活网 | 免费投稿平台</title>
+    <meta name="description" content="大学生生活网在线投稿平台，支持文章代发、校园投稿、活动报道等。简单快捷的投稿流程，24小时审核，专业服务。">
+    <meta name="keywords" content="在线投稿, 大学生投稿, 文章投稿, 校园投稿, 投稿平台">
+    <meta name="author" content="大学生生活网">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.daxueshengshenghuo.com/submit.html">
+    
+    <meta property="og:title" content="在线投稿 - 大学生生活网">
+    <meta property="og:description" content="简单快捷的在线投稿平台，24小时审核">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.daxueshengshenghuo.com/submit.html">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-bar-text">大学生之家网，大学生投稿平台</div>
+                <div class="top-bar-buttons">
+                    <a href="#" class="top-bar-btn">注册</a>
+                    <a href="#" class="top-bar-btn">登录</a>
+                    <a href="submit.html" class="top-bar-btn primary">网上投稿</a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-icon">🎓</div>
+                    <h1>大学生生活网</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="services.html">服务介绍</a></li>
+                    <li><a href="articles.html">文章列表</a></li>
+                    <li><a href="submit.html" class="active">在线投稿</a></li>
+                    <li><a href="contact.html">联系我们</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="submit-page">
+            <div class="container">
+                <h2 class="section-title">在线投稿</h2>
+                <div class="submit-container">
+                    <div class="submit-info">
+                        <h3>投稿须知</h3>
+                        <ul>
+                            <li>请确保稿件内容原创，不得抄袭</li>
+                            <li>稿件内容需符合大学生生活网主题</li>
+                            <li>支持直接输入文章内容或上传docx格式的Word文档</li>
+                            <li>配图不超过5张，超过每张加1元</li>
+                            <li><strong>基础代发服务需支付20元</strong>，请先通过微信支付给 dxsdaifa</li>
+                            <li>投稿后我们会在24小时内审核</li>
+                            <li>审核通过后立即发布</li>
+                        </ul>
+                    </div>
+                    <div class="submit-form">
+                        <form id="submissionForm">
+                            <div class="form-group">
+                                <label for="name">姓名 *</label>
+                                <input type="text" id="name" name="name" required placeholder="请输入您的姓名" value="张同学">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">邮箱 *</label>
+                                <input type="email" id="email" name="email" required placeholder="请输入您的邮箱" value="student@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">手机号码 *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="请输入您的手机号码" value="13800138000">
+                            </div>
+                            <div class="form-group">
+                                <label for="wechat">微信号</label>
+                                <input type="text" id="wechat" name="wechat" placeholder="请输入您的微信号" value="wechat123">
+                            </div>
+                            <div class="form-group">
+                                <label for="qq">QQ号</label>
+                                <input type="text" id="qq" name="qq" placeholder="请输入您的QQ号" value="123456789">
+                            </div>
+                            <div class="form-group">
+                                <label for="title">文章标题 *</label>
+                                <input type="text" id="title" name="title" required placeholder="请输入文章标题" value="男大学生提高羽毛球技术的全攻略">
+                            </div>
+                            <div class="form-group">
+                                <label for="category">文章分类 *</label>
+                                <select id="category" name="category" required>
+                                    <option value="">请选择分类</option>
+                                    <option value="campus" selected>校园生活</option>
+                                    <option value="study">学习经验</option>
+                                    <option value="activity">活动报道</option>
+                                    <option value="volunteer">志愿服务</option>
+                                    <option value="other">其他</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">服务类型 *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">请选择服务类型</option>
+                                    <option value="basic" selected>基础代发 (20元/篇)</option>
+                                    <option value="combo">组合代发 (50元/3个网站)</option>
+                                    <option value="advanced">国家级/省级代发 (面议)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="content">文章内容 *</label>
+                                <textarea id="content" name="content" rows="10" required placeholder="请输入文章内容"># 男大学生提高羽毛球技术的全攻略：从新手到高手的进阶之路
+
+作为一项集速度、力量、技巧与智慧于一体的运动，羽毛球不仅能强健体魄，更能培养反应能力和战略思维。对于男大学生而言，无论是为了社交、竞技还是纯粹的兴趣，提升羽毛球技术都能带来诸多益处。本文将从多个维度出发，为你打造一套系统化的技术提升方案。
+
+## 一、基础技术：夯实根基是关键
+
+### 1. 握拍与站姿：正确的开始
+- **握拍方式**：采用大陆式握拍，拇指与食指形成"V"字形，自然包裹拍柄。避免握拍过紧，保持手腕灵活性。
+- **基本站姿**：双脚与肩同宽，膝盖微屈，重心落在前脚掌上，随时准备启动。
+
+### 2. 发球技术：掌控主动权
+- **正手发球**：低位发球追求稳定性，高位发球强调速度与角度。
+- **反手发球**：适合处理近网小球，注意手腕发力的一致性。
+
+### 3. 步法训练：移动是灵魂
+- **基础步法**：并步、交叉步、垫步的组合运用。
+- **专项练习**：多球训练，设定固定路线，提高步法的准确性和速度。
+
+## 二、专项技术：打造个人特色
+
+### 1. 杀球技术：暴力美学的体现
+- **正手杀球**：引拍充分，利用转体和收腹的力量，击球点在肩上方。
+- **反手杀球**：适合被动情况下的反击，注意手腕的爆发力。
+- **训练方法**：从定点杀球开始，逐渐过渡到移动中杀球，增加杀球的突然性。
+
+### 2. 网前技术：细腻的艺术
+- **放网前球**：控制拍面角度，使球贴网而过，落点靠近前发球线。
+- **勾对角**：利用手腕的变化，突然改变球的方向，打乱对手节奏。
+- **推后场**：在网前被动时，快速将球推向后场，争取回位时间。
+
+### 3. 防守技术：化被动为主动
+- **接杀球**：采用半蹲防守姿势，球拍举至胸前，通过拍面角度控制回球路线。
+- **挑后场**：在被动情况下，将球挑至对方后场，为自己争取回位时间。
+
+## 三、身体素质：技术的支撑
+
+### 1. 力量训练
+- **上肢力量**：哑铃练习、俯卧撑，增强挥拍力量。
+- **下肢力量**：深蹲、跳绳，提高启动速度和跳跃能力。
+- **核心力量**：平板支撑、仰卧起坐，提升身体稳定性和爆发力。
+
+### 2. 耐力训练
+- **有氧训练**：跑步、游泳，提高心肺功能。
+- **专项耐力**：多球训练，连续击球30分钟以上，模拟比赛强度。
+
+### 3. 柔韧性训练
+- **拉伸**：重点拉伸肩、髋、腿等部位，增加关节活动范围。
+- **瑜伽**：改善身体协调性和平衡能力。
+
+## 四、战术与心理：提升竞技水平
+
+### 1. 比赛策略
+- **观察对手**：了解对手的技术特点和习惯，制定相应的战术。
+- **控制节奏**：根据对手情况，调整比赛节奏，快慢结合。
+- **运用假动作**：通过眼神、动作的变化，迷惑对手，创造进攻机会。
+
+### 2. 心理调节
+- **赛前准备**：充分热身，调整心态，树立信心。
+- **比赛中**：保持冷静，不因失误而急躁，专注于每一个球。
+- **赛后总结**：分析比赛中的得失，总结经验教训。
+
+## 五、实战经验：从练习到比赛
+
+### 1. 多打比赛
+- 参加校内比赛、俱乐部活动，积累实战经验。
+- 与不同水平的对手过招，学习不同的技术风格。
+
+### 2. 观看比赛
+- 观看专业比赛，学习顶尖选手的技术和战术。
+- 分析比赛录像，找出自己的不足。
+
+### 3. 寻求指导
+- 向教练或高水平选手请教，获取专业建议。
+- 录制自己的比赛视频，进行自我分析。
+
+## 六、总结：持续进步的秘诀
+
+提高羽毛球技术是一个长期的过程，需要付出时间和努力。男大学生正处于身体和技术的黄金时期，只要坚持科学训练，注重细节，不断总结经验，就能在羽毛球场上取得显著的进步。
+
+记住，技术的提升不仅需要刻苦训练，更需要动脑思考。结合自身特点，形成个人技术风格，才能在比赛中脱颖而出。愿你在羽毛球的道路上越走越远，享受这项运动带来的快乐与成长！</textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="file">上传文章文件 (支持docx格式)</label>
+                                <input type="file" id="file" name="file" accept=".docx,.docx">
+                                <p class="form-hint">支持上传docx格式的Word文档</p>
+                                <div id="filePreview" class="file-preview"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="images">配图 (最多5张)</label>
+                                <input type="file" id="images" name="images" multiple accept="image/*">
+                                <p class="form-hint">超过5张图片，每张加1元</p>
+                            </div>
+                            <div class="form-group">
+                                <label for="remark">备注</label>
+                                <textarea id="remark" name="remark" rows="3" placeholder="其他需要说明的内容">本文为羽毛球技术提升指南，适合男大学生阅读，内容涵盖基础技术、专项技术、身体素质训练、战术心理和实战经验等方面。</textarea>
+                            </div>
+                            <div class="form-group payment-info">
+                                <h4>💰 投稿费用</h4>
+                                <div class="payment-details">
+                                    <p>基础代发服务：<strong>20元/篇</strong></p>
+                                    <p>支付方式：<strong>微信支付</strong></p>
+                                    <p>支付账号：<strong>dxsdaifa</strong></p>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>
+                                    <input type="checkbox" id="paymentConfirmed" required>
+                                    <span>我已通过微信支付20元给 dxsdaifa</span>
+                                </label>
+                                <p class="form-hint">请先完成支付，然后勾选此选项才能提交稿件</p>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">提交投稿</button>
+                                <button type="reset" class="btn btn-secondary">重置表单</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 大学生生活网 版权所有</p>
+            <p>专注大学生投稿服务，助力大学生成长</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('submissionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const paymentConfirmed = document.getElementById('paymentConfirmed').checked;
+            
+            if (!paymentConfirmed) {
+                alert('请先完成支付，然后勾选"我已通过微信支付20元给 dxsdaifa"选项才能提交稿件！');
+                return;
+            }
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            alert('投稿提交成功！\n\n我们会尽快审核您的稿件，请保持联系方式畅通。\n\n如有疑问，请联系：\n微信：dxsdaifa\nQQ：2912642273');
+            
+            this.reset();
+            document.getElementById('filePreview').classList.remove('active');
+            document.getElementById('filePreview').innerHTML = '';
+        });
+
+        document.getElementById('images').addEventListener('change', function(e) {
+            const files = e.target.files;
+            if (files.length > 5) {
+                alert('最多只能上传5张图片，超过5张每张加1元');
+            }
+        });
+
+        document.getElementById('file').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            const filePreview = document.getElementById('filePreview');
+            
+            if (file) {
+                const fileName = file.name.toLowerCase();
+                if (!fileName.endsWith('.docx')) {
+                    alert('只支持上传docx格式的Word文档');
+                    e.target.value = '';
+                    filePreview.classList.remove('active');
+                    filePreview.innerHTML = '';
+                } else {
+                    filePreview.classList.add('active');
+                    filePreview.innerHTML = `
+                        <div class="file-name">
+                            <span>📄</span>
+                            <span>${file.name}</span>
+                        </div>
+                        <button type="button" class="remove-file" onclick="removeFile()">删除</button>
+                    `;
+                }
+            } else {
+                filePreview.classList.remove('active');
+                filePreview.innerHTML = '';
+            }
+        });
+
+        function removeFile() {
+            const fileInput = document.getElementById('file');
+            fileInput.value = '';
+            const filePreview = document.getElementById('filePreview');
+            filePreview.classList.remove('active');
+            filePreview.innerHTML = '';
+        }
+    </script>
+</body>
+</html>
